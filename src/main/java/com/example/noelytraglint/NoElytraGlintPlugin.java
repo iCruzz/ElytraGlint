@@ -23,7 +23,7 @@ public class NoElytraGlintPlugin extends JavaPlugin implements Listener {
         if (item == null || item.getType() != Material.ELYTRA) {
             return;
         }
-        if (item.hasEnchants()) {
+        if (item.hasData(DataComponentTypes.ENCHANTMENTS)) {
             item.setData(DataComponentTypes.ENCHANTMENT_GLINT_OVERRIDE, false);
         }
     }
