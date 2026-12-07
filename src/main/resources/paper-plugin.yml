@@ -1,0 +1,5 @@
+name: NoElytraGlint
+version: 1.0.0
+main: com.example.noelytraglint.NoElytraGlintPlugin
+api-version: "26.3"
+description: Removes enchantment glint from Elytra items so emissive textures stay visible.
