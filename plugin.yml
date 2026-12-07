@@ -1,0 +1,5 @@
+name: NoElytraGlint
+version: 1.0.0
+main: com.example.noelytraglint.NoElytraGlintPlugin
+api-version: '26.3'
+description: Setzt auf Elytren ressourcenschonend enchantment_glint_override auf false.
