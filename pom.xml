@@ -25,7 +25,7 @@
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>26.3-SNAPSHOT</version>
+            <version>DEINE-EXAKTE-26.3-VERSION</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
@@ -35,7 +35,7 @@
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
+                <artifactId>maven-compiler-plugin</groupId>
                 <version>3.13.0</version>
             </plugin>
         </plugins>
